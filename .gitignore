@@ -1,0 +1,8 @@
+*.o
+*.obj
+*.exe
+*.out
+*.lst
+*.log
+*~
+register_analyzer
